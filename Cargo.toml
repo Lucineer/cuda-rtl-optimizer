@@ -1,0 +1,5 @@
+[package]
+name = "cuda-rtl-optimizer"
+version = "0.1.0"
+edition = "2021"
+description = "RTL optimization passes — constant folding, CSE, DCE for hardware description"
